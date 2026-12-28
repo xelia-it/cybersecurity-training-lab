@@ -1,0 +1,52 @@
+# Emacs files
+*~
+\#*\#
+.\#*
+*.elc
+auto-save-list
+tramp
+.projectile-cache*
+.dir-locals.el
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+
+# Python build and runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment and generated secrets/certificates
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.crt
+*.csr
+*.srl
+certs/
+
+# Coverage and local tools
+.coverage
+coverage.xml
+.cache/
+.tool-versions
+.idea/
+.vscode/
+
+# Thumbnails
+.DS_Store
+Thumbs.db
+
+# Logs and generated databases
+*.log
+*.bak
+*.tmp
+*.db
+*.sqlite
+*.sqlite3

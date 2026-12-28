@@ -1,0 +1,32 @@
+# Cybersecurity Training Lab
+
+name: checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Install Python requirements
+        run: pipx install ruff
+
+      - name: Check Python format
+        run: ruff format --check .
+
+      - name: Lint Python scripts
+        run: ruff check .
+
+      - name: Check Python syntax errors
+        run: python3 -m compileall -q .
+
+      - name: Lint shell script
+        run: find . -name '*.sh' -print0 | xargs -0 -r shellcheck

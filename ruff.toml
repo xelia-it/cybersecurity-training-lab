@@ -1,0 +1,9 @@
+# PEP 8 line length
+line-length = 79
+
+[lint]
+# E501: line too long, W505: comment or docstring line too long
+extend-select = ["E501", "W505"]
+
+[lint.pycodestyle]
+max-doc-length = 72
