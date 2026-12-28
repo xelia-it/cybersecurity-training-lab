@@ -1,0 +1,6 @@
+# Managed by Xelia ai-commons@034add1 - do not edit synced files by hand
+# modules: generics python rust
+.github/instructions/secrets.instructions.md
+.github/instructions/python.instructions.md
+.github/instructions/python-testing.instructions.md
+.github/instructions/rust.instructions.md
